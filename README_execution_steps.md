@@ -38,3 +38,9 @@ The email OTP is read through the mail.tm API, so no manual input is needed.
 ## Limitations
 Depends on mail.tm being available and accepted by the site.
 Dropdowns prefer Nepal where listed, otherwise the first option.
+
+## Test Execution Video
+
+Watch the complete signup automation test execution:
+
+https://drive.google.com/file/d/1ISPlD_U45Z5svD6AdZnBLT3QYXWtuPX3/view
