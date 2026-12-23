@@ -43,4 +43,4 @@ Dropdowns prefer Nepal where listed, otherwise the first option.
 
 Watch the complete signup automation test execution:
 
-https://drive.google.com/file/d/1ISPlD_U45Z5svD6AdZnBLT3QYXWtuPX3/view
+https://drive.google.com/file/d/1D09geWx4uP43VlhKB8CEjMeGMetxYi5w/view?usp=drive_link
